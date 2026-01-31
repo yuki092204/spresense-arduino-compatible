@@ -1,0 +1,15 @@
+{
+  "name": "framework-arduinosonyspresense",
+  "version": "3.4.5",
+  "description": "Arduino Core for Sony Spresense (Custom Build)",
+  "keywords": [
+    "framework",
+    "arduino",
+    "sony",
+    "spresense"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yuki092204/spresense-arduino-compatible"
+  }
+}
